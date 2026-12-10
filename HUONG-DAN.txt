@@ -1,0 +1,5 @@
+1. Tao tai khoan tai github.com (mien phi), bam New repository, dat ten tuy y.
+2. Giai nen file zip nay, keo tha TOAN BO noi dung (ke ca thu muc .github) vao repository (Add file > Upload files), bam Commit.
+3. Vao tab Actions, cho khoang 5 phut cho den khi co dau tich xanh.
+4. Bam vao lan chay do, keo xuong muc Artifacts, tai "pha-mau-apk" (file zip chua app-debug.apk).
+5. Chuyen file apk sang dien thoai Android, mo len va cho phep cai tu nguon khong xac dinh.
